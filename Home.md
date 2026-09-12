@@ -40,7 +40,7 @@
 
 ## 版本基线
 
-跟随上游 `versionName`（当前 **2.5.1**）。构建产物见 [nightly release](https://github.com/Vstory/RikkaHub-X/releases/tag/nightly)。
+跟随上游 `versionName`（当前 **2.5.1**）。构建产物见 [release](https://github.com/Vstory/RikkaHub-X/releases/tag/release)。
 
 ## 相关链接
 
